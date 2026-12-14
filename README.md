@@ -52,16 +52,6 @@ chesscom-shop/
 
 ---
 
-## Live Hosting (GitHub Pages)
-
-1. Push or upload all project files to a public GitHub repository.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, select the `main` branch and `/ (root)` folder, then click **Save**.
-4. Visit your live site at: `https://<your-username>.github.io/<repository-name>/`
-
----
-
 ## Credits
 
 - **Organisation**: Chess.com, LLC ([chesscom.shop](https://chesscom.shop/))
-- **Images**: External image assets loaded from Chess.com (`images.chesscomfiles.com`).
